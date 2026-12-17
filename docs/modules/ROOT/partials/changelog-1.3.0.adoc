@@ -1,0 +1,15 @@
+////
+The changelog for a specific release.
+Note that it is best to update the changelog as new code is developed.
+
+All attributes used, must be included in this file to keep it self-contained.
+
+This file is translated into markdown and used for the release notes in the GitHub release!
+////
+
+
+=== Changes
+
+* Use dotnet SDK `11.0.101`
+* Support .NET `11.0`, .net standard `2.0` and .net full framework versions
+* Upgrade package dependencies
