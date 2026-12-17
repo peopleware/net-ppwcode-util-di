@@ -1,4 +1,4 @@
-// Copyright 2025 by PeopleWare n.v..
+// Copyright 2026 by PeopleWare n.v..
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
 // You may obtain a copy of the License at
@@ -79,7 +79,7 @@ public abstract class AbstractFactory
     {
         await using AsyncServiceScope scope = serviceProvider.CreateAsyncScope();
         TService service = Create<TService>(scope.ServiceProvider, parameters);
-        return await action(service, context, cancellationToken);
+        return await action(service, context, cancellationToken).ConfigureAwait(false);
     }
 
     protected T Create<T>(params object[] parameters)
@@ -107,29 +107,29 @@ public abstract class AbstractFactory
         object[]? parameters = null)
         => ExecuteInNewScope<TService, int, TResult>((service, _) => action(service), 0, _serviceProvider, parameters ?? []);
 
-    protected async Task ExecuteInNewScopeAsync<TService, TContext>(
+    protected Task ExecuteInNewScopeAsync<TService, TContext>(
         Func<TService, TContext, CancellationToken, Task> action,
         TContext context,
         object[]? parameters = null,
         CancellationToken cancellationToken = default)
-        => await ExecuteInNewScopeAsync(action, context, _serviceProvider, parameters ?? [], cancellationToken).ConfigureAwait(false);
+        => ExecuteInNewScopeAsync(action, context, _serviceProvider, parameters ?? [], cancellationToken);
 
-    protected async Task<TResult> ExecuteInNewScopeAsync<TService, TContext, TResult>(
+    protected Task<TResult> ExecuteInNewScopeAsync<TService, TContext, TResult>(
         Func<TService, TContext, CancellationToken, Task<TResult>> action,
         TContext context,
         object[]? parameters = null,
         CancellationToken cancellationToken = default)
-        => await ExecuteInNewScopeAsync(action, context, _serviceProvider, parameters ?? [], cancellationToken).ConfigureAwait(false);
+        => ExecuteInNewScopeAsync(action, context, _serviceProvider, parameters ?? [], cancellationToken);
 
-    protected async Task ExecuteInNewScopeAsync<TService>(
+    protected Task ExecuteInNewScopeAsync<TService>(
         Func<TService, CancellationToken, Task> action,
         object[]? parameters = null,
         CancellationToken cancellationToken = default)
-        => await ExecuteInNewScopeAsync<TService, int>(async (service, _, can) => await action(service, can), 0, _serviceProvider, parameters ?? [], cancellationToken).ConfigureAwait(false);
+        => ExecuteInNewScopeAsync<TService, int>((service, _, can) => action(service, can), 0, _serviceProvider, parameters ?? [], cancellationToken);
 
-    protected async Task<TResult> ExecuteInNewScopeAsync<TService, TResult>(
+    protected Task<TResult> ExecuteInNewScopeAsync<TService, TResult>(
         Func<TService, CancellationToken, Task<TResult>> action,
         object[]? parameters = null,
         CancellationToken cancellationToken = default)
-        => await ExecuteInNewScopeAsync<TService, int, TResult>(async (service, _, can) => await action(service, can), 0, _serviceProvider, parameters ?? [], cancellationToken).ConfigureAwait(false);
+        => ExecuteInNewScopeAsync<TService, int, TResult>((service, _, can) => action(service, can), 0, _serviceProvider, parameters ?? [], cancellationToken);
 }

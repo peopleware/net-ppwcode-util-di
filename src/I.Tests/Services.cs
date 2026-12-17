@@ -1,4 +1,4 @@
-﻿// Copyright 2025 by PeopleWare n.v..
+﻿// Copyright 2026 by PeopleWare n.v..
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
 // You may obtain a copy of the License at
@@ -126,15 +126,15 @@ public class Factory
     public int ExecuteInNewScopeUsingServiceA(Func<ServiceA, int> action)
         => ExecuteInNewScope(action);
 
-    public async Task ExecuteInNewScopeUsingServiceAAsync(Func<ServiceA, CancellationToken, Task> action, CancellationToken cancellationToken = default)
-        => await ExecuteInNewScopeAsync(action, null, cancellationToken);
+    public Task ExecuteInNewScopeUsingServiceAAsync(Func<ServiceA, CancellationToken, Task> action, CancellationToken cancellationToken = default)
+        => ExecuteInNewScopeAsync(action, null, cancellationToken);
 
-    public async Task<int> ExecuteInNewScopeUsingServiceAAsync(Func<ServiceA, CancellationToken, Task<int>> action, CancellationToken cancellationToken = default)
-        => await ExecuteInNewScopeAsync(action, null, cancellationToken);
+    public Task<int> ExecuteInNewScopeUsingServiceAAsync(Func<ServiceA, CancellationToken, Task<int>> action, CancellationToken cancellationToken = default)
+        => ExecuteInNewScopeAsync(action, null, cancellationToken);
 
     public void ExecuteInNewScopeUsingServiceC(Action<ServiceC, Context> action, Context context)
         => ExecuteInNewScope(action, context, [context]);
 
-    public async Task ExecuteInNewScopeUsingServiceCAsync(Func<ServiceC, Context, CancellationToken, Task> action, Context context, CancellationToken cancellationToken = default)
-        => await ExecuteInNewScopeAsync(action, context, [context], cancellationToken);
+    public Task ExecuteInNewScopeUsingServiceCAsync(Func<ServiceC, Context, CancellationToken, Task> action, Context context, CancellationToken cancellationToken = default)
+        => ExecuteInNewScopeAsync(action, context, [context], cancellationToken);
 }
