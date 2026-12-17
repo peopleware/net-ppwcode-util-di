@@ -49,7 +49,20 @@
     <!-- package versions -->
     <ItemGroup>
         <!-- PPWCode -->
-        <PackageVersion Include="PPWCode.Vernacular.Contracts.I" Version="1.*" />
+        <PackageVersion Include="PPWCode.Vernacular.Contracts.I" Version="1.*-*" />
+
+        <!-- .net full framework reference assemblies -->
+        <!-- these are explicitly added to avoid issues with cross-platform package lock files -->
+        <!-- https://github.com/NuGet/Home/issues/9195 -->
+        <!-- https://github.com/NuGet/Home/issues/10456 -->
+        <!-- https://github.com/dotnet/sdk/issues/26505 -->
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net462" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net47" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net471" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net481" Version="1.0.3" />
 
         <!-- nunit -->
         <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.*" />
@@ -67,6 +80,9 @@
         <!-- included in each project, using PrivateAssets="All" -->
         <GlobalPackageReference Include="StyleCop.Analyzers" Version="1.3.180" />
         <GlobalPackageReference Include="Microsoft.SourceLink.GitHub" Version="11.*" />
+        
+        <!-- PolySharp for polyfills on .net full framework -->
+        <GlobalPackageReference Include="PolySharp" Version="1.*" />
     </ItemGroup>
 
 </Project>

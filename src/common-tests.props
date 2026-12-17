@@ -8,6 +8,25 @@
 
         <!-- Analyzer -->
         <CodeAnalysisRuleSet>..\Analyzer-Tests.ruleset</CodeAnalysisRuleSet>
+
+        <!-- Test -->
+        <IsTestProject>true</IsTestProject>
+
+        <!-- Target frameworks -->
+        <!-- no tests run on netstandard2.0 -->
+        <TargetFrameworks>net462;net47;net471;net472;net48;net481;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
+
+    </PropertyGroup>
+
+    <PropertyGroup Condition="
+                     ('$(OS)' != 'Windows_NT')
+                     And (('$(TargetFramework)' == 'net462')
+                         Or ('$(TargetFramework)' == 'net47')
+                         Or ('$(TargetFramework)' == 'net471')
+                         Or ('$(TargetFramework)' == 'net472')
+                         Or ('$(TargetFramework)' == 'net48')
+                         Or ('$(TargetFramework)' == 'net481')) ">
+        <IsTestProject>false</IsTestProject>
     </PropertyGroup>
 
     <ItemGroup>
