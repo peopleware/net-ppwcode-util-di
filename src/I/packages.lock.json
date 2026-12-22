@@ -27,12 +27,6 @@
         "resolved": "11.0.101",
         "contentHash": "aqhKYJCF8l4BERVGF1KhFJCvMWcVA+dPfbpW0gFShT+x4BMz7E4EHw5krNCKxeymboL1qaeAKzezAxjtH4P5cA=="
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -107,12 +101,6 @@
         "resolved": "11.0.101",
         "contentHash": "aqhKYJCF8l4BERVGF1KhFJCvMWcVA+dPfbpW0gFShT+x4BMz7E4EHw5krNCKxeymboL1qaeAKzezAxjtH4P5cA=="
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -186,12 +174,6 @@
         "requested": "[11.*, )",
         "resolved": "11.0.101",
         "contentHash": "aqhKYJCF8l4BERVGF1KhFJCvMWcVA+dPfbpW0gFShT+x4BMz7E4EHw5krNCKxeymboL1qaeAKzezAxjtH4P5cA=="
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
@@ -271,12 +253,6 @@
           "Microsoft.SourceLink.Common": "11.0.101",
           "System.IO.Hashing": "11.0.1"
         }
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
@@ -399,12 +375,6 @@
           "System.IO.Hashing": "11.0.1"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -525,12 +495,6 @@
           "Microsoft.SourceLink.Common": "11.0.101",
           "System.IO.Hashing": "11.0.1"
         }
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
@@ -653,12 +617,6 @@
           "Microsoft.NETCore.Platforms": "1.1.0"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -766,12 +724,6 @@
           "System.IO.Hashing": "11.0.1"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -820,12 +772,6 @@
           "Microsoft.SourceLink.Common": "11.0.101",
           "System.IO.Hashing": "11.0.1"
         }
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
@@ -876,12 +822,6 @@
           "System.IO.Hashing": "11.0.1"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -930,12 +870,6 @@
           "Microsoft.SourceLink.Common": "11.0.101",
           "System.IO.Hashing": "11.0.1"
         }
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",

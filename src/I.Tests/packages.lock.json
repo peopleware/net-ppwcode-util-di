@@ -76,12 +76,6 @@
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -347,12 +341,6 @@
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -617,12 +605,6 @@
           "Microsoft.Testing.Extensions.VSTestBridge": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
@@ -893,12 +875,6 @@
           "Microsoft.Testing.Extensions.VSTestBridge": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
@@ -1192,12 +1168,6 @@
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -1490,12 +1460,6 @@
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -1775,12 +1739,6 @@
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -1963,12 +1921,6 @@
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
       },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
-      },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
         "requested": "[1.*-*, )",
@@ -2146,12 +2098,6 @@
           "Microsoft.Testing.Extensions.VSTestBridge": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
@@ -2337,12 +2283,6 @@
           "Microsoft.Testing.Extensions.VSTestBridge": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3"
         }
-      },
-      "PolySharp": {
-        "type": "Direct",
-        "requested": "[1.*, )",
-        "resolved": "1.17.1",
-        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "PPWCode.Vernacular.Contracts.I": {
         "type": "Direct",
