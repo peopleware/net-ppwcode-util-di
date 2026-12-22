@@ -81,9 +81,6 @@
         <!-- included in each project, using PrivateAssets="All" -->
         <GlobalPackageReference Include="StyleCop.Analyzers" Version="1.*" />
         <GlobalPackageReference Include="Microsoft.SourceLink.GitHub" Version="11.*" />
-        
-        <!-- PolySharp for polyfills on .net full framework -->
-        <GlobalPackageReference Include="PolySharp" Version="1.*" />
     </ItemGroup>
 
 </Project>
