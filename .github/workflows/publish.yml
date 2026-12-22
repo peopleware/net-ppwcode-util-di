@@ -24,15 +24,16 @@ jobs:
             name-suffix: 'Windows'
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Setup .NET
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: |
             8.0.x
             9.0.x
             10.0.x
+            11.0.x
           global-json-file: ./global.json
 
       - name: Restore dependencies
@@ -63,7 +64,7 @@ jobs:
             -p:ContinuousIntegrationBuild=true
 
       - name: Publish Test Results
-        uses: dorny/test-reporter@v2
+        uses: dorny/test-reporter@v3
         if: ${{ !cancelled() }} # run this step even if previous step failed
         with:
           name: Test Results - ${{ matrix.name-suffix }}
@@ -94,7 +95,7 @@ jobs:
           fi
 
       - name: Upload Coverage HTML Report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: coverage-report-html-${{ matrix.name-suffix }}
@@ -102,7 +103,7 @@ jobs:
           retention-days: 30
 
       - name: Upload Test and Coverage Raw Results
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: test-and-coverage-raw-${{ matrix.name-suffix }}
@@ -118,7 +119,7 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Extract version from tag
         id: get_version
@@ -213,12 +214,13 @@ jobs:
           fi
 
       - name: Setup .NET
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: |
             8.0.x
             9.0.x
             10.0.x
+            11.0.x
           global-json-file: ./global.json
 
       - name: Restore dependencies
@@ -263,7 +265,7 @@ jobs:
 
       - name: Download all artifacts
         if: steps.get_version.outputs.is_prerelease == 'false'
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           path: release-artifacts
 
@@ -288,7 +290,7 @@ jobs:
 
       - name: Create GitHub Release
         if: steps.get_version.outputs.is_prerelease == 'false'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: |
             release-artifacts/*.zip

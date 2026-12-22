@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Checkout tag ${{ inputs.tag }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag }}
 
@@ -83,12 +83,13 @@ jobs:
           echo "Version clean: $VERSION_CLEAN"
 
       - name: Setup .NET
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: |
             8.0.x
             9.0.x
             10.0.x
+            11.0.x
           global-json-file: ./global.json
 
       - name: Restore dependencies
@@ -127,7 +128,7 @@ jobs:
           zip -r -9 ../release-artifacts/PPWCode.Util.DI.I-nuget-pkgs_${{ steps.get_version.outputs.version }}.zip *.nupkg
 
       - name: Upload reproduced release artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: PPWCode.Util.DI.I-nuget-pkgs_${{ steps.get_version.outputs.version }}.zip
           path: release-artifacts/PPWCode.Util.DI.I-nuget-pkgs_${{ steps.get_version.outputs.version }}.zip

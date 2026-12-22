@@ -8,6 +8,24 @@
 
         <!-- Analyzer -->
         <CodeAnalysisRuleSet>..\Analyzer-Tests.ruleset</CodeAnalysisRuleSet>
+
+        <!-- Test -->
+        <IsTestProject>true</IsTestProject>
+
+        <!-- Target frameworks -->
+        <TargetFrameworks>$(PpwcodeTargetsExecutable)</TargetFrameworks>
+
+    </PropertyGroup>
+
+    <PropertyGroup Condition="
+                     ('$(OS)' != 'Windows_NT')
+                     And (('$(TargetFramework)' == 'net462')
+                         Or ('$(TargetFramework)' == 'net47')
+                         Or ('$(TargetFramework)' == 'net471')
+                         Or ('$(TargetFramework)' == 'net472')
+                         Or ('$(TargetFramework)' == 'net48')
+                         Or ('$(TargetFramework)' == 'net481')) ">
+        <IsTestProject>false</IsTestProject>
     </PropertyGroup>
 
     <ItemGroup>

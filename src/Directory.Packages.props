@@ -19,7 +19,8 @@
     <!-- package versions -->
     <!-- Microsoft: framework dependent -->
     <Choose>
-        <When Condition="'$(TargetFramework)' == 'net8.0'">
+        <!-- netstandard2.0: always use lowest version across all compatible target frameworks -->
+        <When Condition="('$(TargetFramework)' == 'netstandard2.0') Or ('$(TargetFramework)' == 'net8.0')">
             <ItemGroup>
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.*" />
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="8.*" />
@@ -31,10 +32,17 @@
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="9.*" />
             </ItemGroup>
         </When>
-        <Otherwise>
+        <When Condition="'$(TargetFramework)' == 'net10.0'">
             <ItemGroup>
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.*" />
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.*" />
+            </ItemGroup>
+        </When>
+        <!-- used for both .net 11 and .net full framework -->
+        <Otherwise>
+            <ItemGroup>
+                <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.*" />
+                <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.*" />
             </ItemGroup>
         </Otherwise>
     </Choose>
@@ -42,11 +50,24 @@
     <!-- package versions -->
     <ItemGroup>
         <!-- PPWCode -->
-        <PackageVersion Include="PPWCode.Vernacular.Contracts.I" Version="1.*" />
+        <PackageVersion Include="PPWCode.Vernacular.Contracts.I" Version="1.*-*" />
+
+        <!-- .net full framework reference assemblies -->
+        <!-- these are explicitly added to avoid issues with cross-platform package lock files -->
+        <!-- https://github.com/NuGet/Home/issues/9195 -->
+        <!-- https://github.com/NuGet/Home/issues/10456 -->
+        <!-- https://github.com/dotnet/sdk/issues/26505 -->
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net462" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net47" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net471" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" />
+        <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net481" Version="1.0.3" />
 
         <!-- nunit -->
         <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.*" />
-        <PackageVersion Include="NUnit" Version="4.*" />
+        <PackageVersion Include="NUnit" Version="5.*" />
         <PackageVersion Include="NUnit3TestAdapter" Version="6.*" />
         <PackageVersion Include="JunitXml.TestLogger" Version="8.*" />
         <PackageVersion Include="coverlet.collector" Version="10.*" />
@@ -58,8 +79,8 @@
     <!-- global package references -->
     <ItemGroup>
         <!-- included in each project, using PrivateAssets="All" -->
-        <GlobalPackageReference Include="StyleCop.Analyzers" Version="1.2.0-beta.556" />
-        <GlobalPackageReference Include="Microsoft.SourceLink.GitHub" Version="10.*" />
+        <GlobalPackageReference Include="StyleCop.Analyzers" Version="1.*" />
+        <GlobalPackageReference Include="Microsoft.SourceLink.GitHub" Version="11.*" />
     </ItemGroup>
 
 </Project>
