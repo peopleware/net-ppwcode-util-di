@@ -75,6 +75,11 @@ https://peopleware.github.io/net-ppwcode-docs/ppwcode-util-di-i/changelog.html
         <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
         <RestoreLockedMode>true</RestoreLockedMode>
 
+        <!-- package validation -->
+        <!-- guard consistency across target frameworks and backwards compatibility of public api  -->
+        <EnablePackageValidation>true</EnablePackageValidation>
+        <PackageValidationBaselineVersion>1.2.0</PackageValidationBaselineVersion>
+
         <!-- to avoid automatically getting the reference assemblies -->
         <!-- note: the reference assemblies are added explicitly -->
         <!-- to avoid differences in the package lock files across OSes -->
