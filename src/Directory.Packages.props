@@ -19,7 +19,8 @@
     <!-- package versions -->
     <!-- Microsoft: framework dependent -->
     <Choose>
-        <When Condition="'$(TargetFramework)' == 'net8.0'">
+        <!-- netstandard2.0: always use lowest version across all compatible target frameworks -->
+        <When Condition="('$(TargetFramework)' == 'netstandard2.0') Or ('$(TargetFramework)' == 'net8.0')">
             <ItemGroup>
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.*" />
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="8.*" />
@@ -37,8 +38,8 @@
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.*" />
             </ItemGroup>
         </When>
+        <!-- used for both .net 11 and .net full framework -->
         <Otherwise>
-            <!-- used for both .net 11 and .net full framework -->
             <ItemGroup>
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.*" />
                 <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.*" />
